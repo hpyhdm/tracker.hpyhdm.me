@@ -66,7 +66,7 @@ export default function App() {
 
   return (
     <main className={styles.auth}>
-      <h1>money.log</h1>
+      <h1>tracker</h1>
       {!supabase ? <p role="alert">Invalid Supabase settings. <Translation>연결 설정을 확인하세요.</Translation></p>
         : state === 'loading' ? <p>Connecting… <Translation>연결 중</Translation></p>
         : state === 'login' ? (
